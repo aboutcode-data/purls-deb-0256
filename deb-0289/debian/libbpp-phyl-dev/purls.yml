@@ -34,3 +34,4 @@
 - pkg:deb/debian/libbpp-phyl-dev@2.4.1-8?arch=mipsel
 - pkg:deb/debian/libbpp-phyl-dev@2.4.1-8?arch=ppc64el
 - pkg:deb/debian/libbpp-phyl-dev@2.4.1-8?arch=s390x
+- pkg:deb/debian/libbpp-phyl-dev@3.0.0-2?arch=riscv64
