@@ -75,3 +75,6 @@
 - pkg:deb/debian/incus-agent@7.6.0-1~exp1?arch=loong64
 - pkg:deb/debian/incus-agent@7.6.0-1~exp1?arch=ppc64el
 - pkg:deb/debian/incus-agent@7.6.0-1~exp1?arch=s390x
+- pkg:deb/debian/incus-agent@7.7.0-1~exp1?arch=amd64
+- pkg:deb/debian/incus-agent@7.7.0-1~exp1?arch=i386
+- pkg:deb/debian/incus-agent@7.7.0-1~exp1?arch=ppc64el
