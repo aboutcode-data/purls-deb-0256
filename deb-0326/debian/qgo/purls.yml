@@ -15,3 +15,6 @@
 - pkg:deb/debian/qgo@2.1~git-20180413-1%2Bb3?arch=arm64
 - pkg:deb/debian/qgo@2.1~git-20180413-1?arch=armel
 - pkg:deb/debian/qgo@2.1~git-20180413-1?arch=armhf
+- pkg:deb/debian/qgo@2.1~git-20180413-4?arch=amd64
+- pkg:deb/debian/qgo@2.1~git-20180413-4?arch=i386
+- pkg:deb/debian/qgo@2.1~git-20180413-4?arch=ppc64el
