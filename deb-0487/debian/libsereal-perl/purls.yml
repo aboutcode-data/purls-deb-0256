@@ -3,3 +3,4 @@
 - pkg:deb/debian/libsereal-perl@5.004-1?arch=all
 - pkg:deb/debian/libsereal-perl@5.011-1?arch=all
 - pkg:deb/debian/libsereal-perl@6.003-1?arch=all
+- pkg:deb/debian/libsereal-perl@7.008-1?arch=all

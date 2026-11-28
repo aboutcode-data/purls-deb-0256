@@ -26,3 +26,4 @@
 - pkg:deb/debian/minder@1.9.2-1?arch=arm64
 - pkg:deb/debian/minder@1.9.2-1?arch=armhf
 - pkg:deb/debian/minder@1.9.2-1?arch=i386
+- pkg:deb/debian/minder@3.0.0-1?arch=riscv64
