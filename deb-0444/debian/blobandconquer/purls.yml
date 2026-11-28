@@ -19,3 +19,7 @@
 - pkg:deb/debian/blobandconquer@1.11-dfsg%2B20-5?arch=ppc64el
 - pkg:deb/debian/blobandconquer@1.11-dfsg%2B20-5?arch=riscv64
 - pkg:deb/debian/blobandconquer@1.11-dfsg%2B20-5?arch=s390x
+- pkg:deb/debian/blobandconquer@1.11-dfsg%2B20-7?arch=amd64
+- pkg:deb/debian/blobandconquer@1.11-dfsg%2B20-7?arch=i386
+- pkg:deb/debian/blobandconquer@1.11-dfsg%2B20-7?arch=ppc64el
+- pkg:deb/debian/blobandconquer@1.11-dfsg%2B20-7?arch=riscv64

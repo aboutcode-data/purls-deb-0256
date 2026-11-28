@@ -25,3 +25,4 @@
 - pkg:deb/debian/cinnamon@6.4.13-1?arch=ppc64el
 - pkg:deb/debian/cinnamon@6.4.13-1?arch=riscv64
 - pkg:deb/debian/cinnamon@6.4.13-1?arch=s390x
+- pkg:deb/debian/cinnamon@6.6.9-4?arch=riscv64
