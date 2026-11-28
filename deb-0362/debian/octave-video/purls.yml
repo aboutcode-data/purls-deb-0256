@@ -30,4 +30,5 @@
 - pkg:deb/debian/octave-video@2.1.3-4?arch=i386
 - pkg:deb/debian/octave-video@2.1.3-4?arch=loong64
 - pkg:deb/debian/octave-video@2.1.3-4?arch=ppc64el
+- pkg:deb/debian/octave-video@2.1.3-4?arch=riscv64
 - pkg:deb/debian/octave-video@2.1.3-4?arch=s390x

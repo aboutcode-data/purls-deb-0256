@@ -34,4 +34,5 @@
 - pkg:deb/debian/par2@2.0.0-1?arch=i386
 - pkg:deb/debian/par2@2.0.0-1?arch=loong64
 - pkg:deb/debian/par2@2.0.0-1?arch=ppc64el
+- pkg:deb/debian/par2@2.0.0-1?arch=riscv64
 - pkg:deb/debian/par2@2.0.0-1?arch=s390x
