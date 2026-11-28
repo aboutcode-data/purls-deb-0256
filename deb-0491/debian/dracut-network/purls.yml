@@ -6,3 +6,7 @@
 - pkg:deb/debian/dracut-network@110-1?arch=all
 - pkg:deb/debian/dracut-network@110-2?arch=all
 - pkg:deb/debian/dracut-network@112-7?arch=all
+- pkg:deb/debian/dracut-network@113-2?arch=amd64
+- pkg:deb/debian/dracut-network@113-2?arch=i386
+- pkg:deb/debian/dracut-network@113-2?arch=ppc64el
+- pkg:deb/debian/dracut-network@113-2?arch=riscv64
