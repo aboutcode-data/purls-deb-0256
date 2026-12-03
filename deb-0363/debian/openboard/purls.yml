@@ -15,3 +15,7 @@
 - pkg:deb/debian/openboard@1.7.3%2Bdfsg-0.1%2Bb1?arch=arm64
 - pkg:deb/debian/openboard@1.7.3%2Bdfsg-0.1%2Bb1?arch=armhf
 - pkg:deb/debian/openboard@1.7.3%2Bdfsg-0.1%2Bb1?arch=i386
+- pkg:deb/debian/openboard@1.7.7%2Bdfsg-2.1%2Bb1?arch=amd64
+- pkg:deb/debian/openboard@1.7.7%2Bdfsg-2.1%2Bb1?arch=arm64
+- pkg:deb/debian/openboard@1.7.7%2Bdfsg-2.1%2Bb1?arch=armhf
+- pkg:deb/debian/openboard@1.7.7%2Bdfsg-2.1%2Bb1?arch=i386
