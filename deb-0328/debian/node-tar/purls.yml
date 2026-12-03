@@ -2,3 +2,4 @@
 - pkg:deb/debian/node-tar@6.1.13%2B~cs7.0.5-1?arch=all
 - pkg:deb/debian/node-tar@6.2.1%2Bds1%2B~cs6.1.13-1?arch=all
 - pkg:deb/debian/node-tar@6.2.1%2B~cs7.0.8-1?arch=all
+- pkg:deb/debian/node-tar@7.5.24%2B~4.0.1-1?arch=all
