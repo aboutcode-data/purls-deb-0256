@@ -26,3 +26,4 @@
 - pkg:deb/debian/cif-tools@1.0.7-1?arch=mipsel
 - pkg:deb/debian/cif-tools@1.0.7-1?arch=ppc64el
 - pkg:deb/debian/cif-tools@1.0.7-1?arch=s390x
+- pkg:deb/debian/cif-tools@2.0.1-2?arch=riscv64
