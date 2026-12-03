@@ -8,6 +8,7 @@
 - pkg:deb/debian/blasr@5.3.5%2Bdfsg-7%2Bb1?arch=arm64
 - pkg:deb/debian/blasr@5.3.5%2Bdfsg-7%2Bb1?arch=ppc64el
 - pkg:deb/debian/blasr@5.3.5%2Bdfsg-7%2Bb1?arch=riscv64
+- pkg:deb/debian/blasr@5.3.5%2Bdfsg-8%2Bb2?arch=riscv64
 - pkg:deb/debian/blasr@5.3.5%2Bdfsg-8?arch=amd64
 - pkg:deb/debian/blasr@5.3.5%2Bdfsg-8?arch=arm64
 - pkg:deb/debian/blasr@5.3.5%2Bdfsg-8?arch=ppc64el
