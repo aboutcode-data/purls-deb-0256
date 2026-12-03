@@ -17,3 +17,4 @@
 - pkg:deb/debian/libobjc-13-dev@13.5.0-4?arch=i386
 - pkg:deb/debian/libobjc-13-dev@13.5.0-5?arch=amd64
 - pkg:deb/debian/libobjc-13-dev@13.5.0-5?arch=i386
+- pkg:deb/debian/libobjc-13-dev@13.5.0-5?arch=s390x
