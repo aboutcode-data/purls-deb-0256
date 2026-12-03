@@ -20,3 +20,4 @@
 - pkg:deb/debian/libemail-address-xs-perl@1.05-1%2Bb4?arch=i386
 - pkg:deb/debian/libemail-address-xs-perl@1.05-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/libemail-address-xs-perl@1.05-1%2Bb4?arch=s390x
+- pkg:deb/debian/libemail-address-xs-perl@1.06-1?arch=riscv64
