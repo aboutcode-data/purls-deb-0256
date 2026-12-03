@@ -28,6 +28,7 @@
 - pkg:deb/debian/hdf5-plugin-lzf@3.16.0-8?arch=ppc64el
 - pkg:deb/debian/hdf5-plugin-lzf@3.16.0-8?arch=riscv64
 - pkg:deb/debian/hdf5-plugin-lzf@3.16.0-8?arch=s390x
+- pkg:deb/debian/hdf5-plugin-lzf@3.16.0-9?arch=amd64
 - pkg:deb/debian/hdf5-plugin-lzf@3.7.0-8?arch=amd64
 - pkg:deb/debian/hdf5-plugin-lzf@3.7.0-8?arch=arm64
 - pkg:deb/debian/hdf5-plugin-lzf@3.7.0-8?arch=armel
