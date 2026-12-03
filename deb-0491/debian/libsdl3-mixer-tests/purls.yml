@@ -5,3 +5,4 @@
 - pkg:deb/debian/libsdl3-mixer-tests@3.1~git20251030~8c516fc%2Bds-1?arch=ppc64el
 - pkg:deb/debian/libsdl3-mixer-tests@3.1~git20251030~8c516fc%2Bds-1?arch=riscv64
 - pkg:deb/debian/libsdl3-mixer-tests@3.1~git20251030~8c516fc%2Bds-1?arch=s390x
+- pkg:deb/debian/libsdl3-mixer-tests@3.2.6%2Bds-1?arch=riscv64

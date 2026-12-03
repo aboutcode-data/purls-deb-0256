@@ -26,3 +26,4 @@
 - pkg:deb/debian/libsfml-dev@3.0.2%2Bdfsg-1?arch=ppc64el
 - pkg:deb/debian/libsfml-dev@3.0.2%2Bdfsg-1?arch=riscv64
 - pkg:deb/debian/libsfml-dev@3.0.2%2Bdfsg-1?arch=s390x
+- pkg:deb/debian/libsfml-dev@3.1.0%2Bdfsg-6?arch=riscv64
