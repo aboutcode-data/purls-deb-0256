@@ -39,3 +39,4 @@
 - pkg:deb/debian/gnupg-utils@2.4.9-9?arch=i386
 - pkg:deb/debian/gnupg-utils@2.4.9-9?arch=loong64
 - pkg:deb/debian/gnupg-utils@2.4.9-9?arch=ppc64el
+- pkg:deb/debian/gnupg-utils@2.4.9-9?arch=s390x
