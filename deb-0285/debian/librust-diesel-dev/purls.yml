@@ -21,3 +21,4 @@
 - pkg:deb/debian/librust-diesel-dev@2.3.14-1?arch=ppc64el
 - pkg:deb/debian/librust-diesel-dev@2.3.14-1?arch=riscv64
 - pkg:deb/debian/librust-diesel-dev@2.3.14-1?arch=s390x
+- pkg:deb/debian/librust-diesel-dev@2.3.14-2?arch=riscv64
