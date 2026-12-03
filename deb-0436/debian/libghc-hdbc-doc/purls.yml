@@ -1,3 +1,4 @@
 - pkg:deb/debian/libghc-hdbc-doc@2.4.0.3-1?arch=all
 - pkg:deb/debian/libghc-hdbc-doc@2.4.0.4-1?arch=all
 - pkg:deb/debian/libghc-hdbc-doc@2.4.0.4-3?arch=all
+- pkg:deb/debian/libghc-hdbc-doc@2.4.0.5-1?arch=all
