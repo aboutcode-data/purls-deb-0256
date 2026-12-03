@@ -1,0 +1,4 @@
+- pkg:deb/debian/freac@1.1.7%2Bgit20261129.2432807%2Bds-1?arch=amd64
+- pkg:deb/debian/freac@1.1.7%2Bgit20261129.2432807%2Bds-1?arch=arm64
+- pkg:deb/debian/freac@1.1.7%2Bgit20261129.2432807%2Bds-1?arch=armhf
+- pkg:deb/debian/freac@1.1.7%2Bgit20261129.2432807%2Bds-1?arch=i386
