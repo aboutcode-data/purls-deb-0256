@@ -22,3 +22,4 @@
 - pkg:deb/debian/librust-rusqlite-dev@0.29.0-4?arch=ppc64el
 - pkg:deb/debian/librust-rusqlite-dev@0.29.0-4?arch=riscv64
 - pkg:deb/debian/librust-rusqlite-dev@0.29.0-4?arch=s390x
+- pkg:deb/debian/librust-rusqlite-dev@0.40.2-3?arch=riscv64
