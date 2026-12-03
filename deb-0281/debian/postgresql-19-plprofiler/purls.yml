@@ -1,0 +1,7 @@
+- pkg:deb/debian/postgresql-19-plprofiler@4.2.5-5?arch=riscv64
+- pkg:deb/debian/postgresql-19-plprofiler@4.2.5-6?arch=amd64
+- pkg:deb/debian/postgresql-19-plprofiler@4.2.5-6?arch=arm64
+- pkg:deb/debian/postgresql-19-plprofiler@4.2.5-6?arch=loong64
+- pkg:deb/debian/postgresql-19-plprofiler@4.2.5-6?arch=ppc64el
+- pkg:deb/debian/postgresql-19-plprofiler@4.2.5-6?arch=riscv64
+- pkg:deb/debian/postgresql-19-plprofiler@4.2.5-6?arch=s390x

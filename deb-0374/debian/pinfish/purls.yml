@@ -20,3 +20,4 @@
 - pkg:deb/debian/pinfish@0.1.0%2Bds-4%2Bb9?arch=ppc64el
 - pkg:deb/debian/pinfish@0.1.0%2Bds-4%2Bb9?arch=riscv64
 - pkg:deb/debian/pinfish@0.1.0%2Bds-4%2Bb9?arch=s390x
+- pkg:deb/debian/pinfish@0.1.0%2Bds-6%2Bb1?arch=riscv64

@@ -11,3 +11,5 @@
 - pkg:deb/debian/python3-petsc4py-64-real3.25@3.25.6-2?arch=armhf
 - pkg:deb/debian/python3-petsc4py-64-real3.25@3.25.6-2?arch=i386
 - pkg:deb/debian/python3-petsc4py-64-real3.25@3.25.6-2?arch=loong64
+- pkg:deb/debian/python3-petsc4py-64-real3.25@3.25.6-2?arch=ppc64el
+- pkg:deb/debian/python3-petsc4py-64-real3.25@3.25.6-2?arch=s390x
