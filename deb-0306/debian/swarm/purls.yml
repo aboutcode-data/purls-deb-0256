@@ -8,3 +8,6 @@
 - pkg:deb/debian/swarm@3.1.6%2Bdfsg-1?arch=amd64
 - pkg:deb/debian/swarm@3.1.6%2Bdfsg-1?arch=arm64
 - pkg:deb/debian/swarm@3.1.6%2Bdfsg-1?arch=ppc64el
+- pkg:deb/debian/swarm@3.2.0%2Bdfsg-1?arch=amd64
+- pkg:deb/debian/swarm@3.2.0%2Bdfsg-1?arch=arm64
+- pkg:deb/debian/swarm@3.2.0%2Bdfsg-1?arch=ppc64el
