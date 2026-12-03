@@ -26,3 +26,4 @@
 - pkg:deb/debian/librust-pest-dev@2.8.4-1?arch=ppc64el
 - pkg:deb/debian/librust-pest-dev@2.8.4-1?arch=riscv64
 - pkg:deb/debian/librust-pest-dev@2.8.4-1?arch=s390x
+- pkg:deb/debian/librust-pest-dev@2.9.6-2?arch=riscv64

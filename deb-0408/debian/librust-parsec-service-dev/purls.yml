@@ -13,3 +13,10 @@
 - pkg:deb/debian/librust-parsec-service-dev@1.4.1-4%2Bb1?arch=ppc64el
 - pkg:deb/debian/librust-parsec-service-dev@1.4.1-4%2Bb1?arch=s390x
 - pkg:deb/debian/librust-parsec-service-dev@1.4.1-4?arch=riscv64
+- pkg:deb/debian/librust-parsec-service-dev@1.5.0%2Bds-3?arch=amd64
+- pkg:deb/debian/librust-parsec-service-dev@1.5.0%2Bds-3?arch=arm64
+- pkg:deb/debian/librust-parsec-service-dev@1.5.0%2Bds-3?arch=armhf
+- pkg:deb/debian/librust-parsec-service-dev@1.5.0%2Bds-3?arch=i386
+- pkg:deb/debian/librust-parsec-service-dev@1.5.0%2Bds-3?arch=loong64
+- pkg:deb/debian/librust-parsec-service-dev@1.5.0%2Bds-3?arch=ppc64el
+- pkg:deb/debian/librust-parsec-service-dev@1.5.0%2Bds-3?arch=s390x
