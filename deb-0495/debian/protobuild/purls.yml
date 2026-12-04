@@ -13,3 +13,4 @@
 - pkg:deb/debian/protobuild@0.3.0-2%2Bb11?arch=ppc64el
 - pkg:deb/debian/protobuild@0.3.0-2%2Bb11?arch=riscv64
 - pkg:deb/debian/protobuild@0.3.0-2%2Bb11?arch=s390x
+- pkg:deb/debian/protobuild@0.3.0-2%2Bb13?arch=riscv64
