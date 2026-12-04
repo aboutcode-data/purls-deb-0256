@@ -22,3 +22,4 @@
 - pkg:deb/debian/obfs4proxy@0.0.14-2%2Bb6?arch=ppc64el
 - pkg:deb/debian/obfs4proxy@0.0.14-2%2Bb6?arch=riscv64
 - pkg:deb/debian/obfs4proxy@0.0.14-2%2Bb6?arch=s390x
+- pkg:deb/debian/obfs4proxy@0.0.14-2%2Bb8?arch=riscv64
