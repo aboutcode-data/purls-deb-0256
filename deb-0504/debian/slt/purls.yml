@@ -1,5 +1,6 @@
 - pkg:deb/debian/slt@0.0.git20140301-6%2Bb12?arch=riscv64
 - pkg:deb/debian/slt@0.0.git20140301-6%2Bb13?arch=riscv64
+- pkg:deb/debian/slt@0.0.git20140301-6%2Bb15?arch=riscv64
 - pkg:deb/debian/slt@0.0.git20140301-6%2Bb20?arch=amd64
 - pkg:deb/debian/slt@0.0.git20140301-6%2Bb20?arch=arm64
 - pkg:deb/debian/slt@0.0.git20140301-6%2Bb20?arch=armel

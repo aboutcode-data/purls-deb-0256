@@ -13,3 +13,4 @@
 - pkg:deb/debian/terraform-switcher@0.13.1308%2Bds-1%2Bb13?arch=s390x
 - pkg:deb/debian/terraform-switcher@0.13.1308%2Bds-1%2Bb14?arch=amd64
 - pkg:deb/debian/terraform-switcher@0.13.1308%2Bds-1%2Bb14?arch=riscv64
+- pkg:deb/debian/terraform-switcher@0.13.1308%2Bds-1%2Bb16?arch=riscv64
