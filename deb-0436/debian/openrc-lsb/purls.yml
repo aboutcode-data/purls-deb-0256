@@ -1,0 +1,2 @@
+- pkg:deb/debian/openrc-lsb@0.64.1-4?arch=ppc64el
+- pkg:deb/debian/openrc-lsb@0.64.1-4?arch=s390x

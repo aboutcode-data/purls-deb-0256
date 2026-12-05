@@ -36,3 +36,4 @@
 - pkg:deb/debian/lilypond@2.26.0-3?arch=amd64
 - pkg:deb/debian/lilypond@2.26.0-3?arch=i386
 - pkg:deb/debian/lilypond@2.26.0-3?arch=ppc64el
+- pkg:deb/debian/lilypond@2.26.0-3?arch=riscv64
