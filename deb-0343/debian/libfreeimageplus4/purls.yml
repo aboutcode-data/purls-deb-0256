@@ -1,3 +1,4 @@
+- pkg:deb/debian/libfreeimageplus4@4.2.1%2Bds-1?arch=s390x
 - pkg:deb/debian/libfreeimageplus4@4.2.1%2Bds-1~exp3?arch=amd64
 - pkg:deb/debian/libfreeimageplus4@4.2.1%2Bds-1~exp3?arch=arm64
 - pkg:deb/debian/libfreeimageplus4@4.2.1%2Bds-1~exp3?arch=armhf
