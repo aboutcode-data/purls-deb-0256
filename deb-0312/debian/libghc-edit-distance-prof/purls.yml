@@ -19,4 +19,8 @@
 - pkg:deb/debian/libghc-edit-distance-prof@0.2.2.1-14?arch=ppc64el
 - pkg:deb/debian/libghc-edit-distance-prof@0.2.2.1-14?arch=riscv64
 - pkg:deb/debian/libghc-edit-distance-prof@0.2.2.1-14?arch=s390x
+- pkg:deb/debian/libghc-edit-distance-prof@0.2.2.1-15%2Bb3?arch=amd64
+- pkg:deb/debian/libghc-edit-distance-prof@0.2.2.1-15%2Bb3?arch=arm64
+- pkg:deb/debian/libghc-edit-distance-prof@0.2.2.1-15%2Bb3?arch=armhf
+- pkg:deb/debian/libghc-edit-distance-prof@0.2.2.1-15%2Bb3?arch=i386
 - pkg:deb/debian/libghc-edit-distance-prof@0.2.2.1-15?arch=loong64
