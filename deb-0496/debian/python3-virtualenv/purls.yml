@@ -3,3 +3,4 @@
 - pkg:deb/debian/python3-virtualenv@20.35.4%2Bds-1?arch=all
 - pkg:deb/debian/python3-virtualenv@20.38.0%2Bds-1?arch=all
 - pkg:deb/debian/python3-virtualenv@20.4.0%2Bds-2%2Bdeb11u1?arch=all
+- pkg:deb/debian/python3-virtualenv@21.16.0%2Bds-1?arch=all

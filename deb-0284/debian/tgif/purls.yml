@@ -28,3 +28,5 @@
 - pkg:deb/debian/tgif@4.2.5-4?arch=s390x
 - pkg:deb/debian/tgif@4.2.5-7?arch=ppc64el
 - pkg:deb/debian/tgif@4.2.5-7?arch=riscv64
+- pkg:deb/debian/tgif@4.2.5-8?arch=arm64
+- pkg:deb/debian/tgif@4.2.5-8?arch=armhf
