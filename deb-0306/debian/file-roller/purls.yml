@@ -33,3 +33,4 @@
 - pkg:deb/debian/file-roller@44.6-3?arch=ppc64el
 - pkg:deb/debian/file-roller@44.6-3?arch=riscv64
 - pkg:deb/debian/file-roller@44.6-3?arch=s390x
+- pkg:deb/debian/file-roller@44.8-1?arch=riscv64
