@@ -5,4 +5,5 @@
 - pkg:deb/debian/libghc-modern-uri-dev@0.3.6.1-1?arch=ppc64el
 - pkg:deb/debian/libghc-modern-uri-dev@0.3.6.1-1?arch=riscv64
 - pkg:deb/debian/libghc-modern-uri-dev@0.3.6.1-1?arch=s390x
+- pkg:deb/debian/libghc-modern-uri-dev@0.3.6.1-2%2Bb3?arch=i386
 - pkg:deb/debian/libghc-modern-uri-dev@0.3.6.1-2?arch=loong64
