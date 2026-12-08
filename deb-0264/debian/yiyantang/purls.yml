@@ -6,6 +6,13 @@
 - pkg:deb/debian/yiyantang@0.7.0-10?arch=ppc64el
 - pkg:deb/debian/yiyantang@0.7.0-10?arch=riscv64
 - pkg:deb/debian/yiyantang@0.7.0-10?arch=s390x
+- pkg:deb/debian/yiyantang@0.7.0-13?arch=amd64
+- pkg:deb/debian/yiyantang@0.7.0-13?arch=arm64
+- pkg:deb/debian/yiyantang@0.7.0-13?arch=armhf
+- pkg:deb/debian/yiyantang@0.7.0-13?arch=i386
+- pkg:deb/debian/yiyantang@0.7.0-13?arch=loong64
+- pkg:deb/debian/yiyantang@0.7.0-13?arch=ppc64el
+- pkg:deb/debian/yiyantang@0.7.0-13?arch=s390x
 - pkg:deb/debian/yiyantang@0.7.0-8?arch=amd64
 - pkg:deb/debian/yiyantang@0.7.0-8?arch=arm64
 - pkg:deb/debian/yiyantang@0.7.0-8?arch=armel
