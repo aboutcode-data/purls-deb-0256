@@ -22,4 +22,9 @@
 - pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6%2Bb3?arch=i386
+- pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6%2Bb4?arch=amd64
+- pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6%2Bb4?arch=arm64
+- pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6%2Bb4?arch=i386
+- pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6%2Bb4?arch=s390x
 - pkg:deb/debian/libghc-pipes-group-prof@1.0.12-6?arch=loong64
