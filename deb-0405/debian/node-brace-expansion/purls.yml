@@ -1,3 +1,4 @@
 - pkg:deb/debian/node-brace-expansion@2.0.0-1?arch=all
 - pkg:deb/debian/node-brace-expansion@2.0.1%2B~1.1.0-2?arch=all
 - pkg:deb/debian/node-brace-expansion@2.0.1-2?arch=all
+- pkg:deb/debian/node-brace-expansion@5.1.2%2B~1.1.2-3?arch=all
