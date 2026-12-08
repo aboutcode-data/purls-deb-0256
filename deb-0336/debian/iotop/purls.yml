@@ -34,3 +34,4 @@
 - pkg:deb/debian/iotop@0.6-42-ga14256a-0.3%2Bb4?arch=ppc64el
 - pkg:deb/debian/iotop@0.6-42-ga14256a-0.3%2Bb4?arch=riscv64
 - pkg:deb/debian/iotop@0.6-42-ga14256a-0.3%2Bb4?arch=s390x
+- pkg:deb/debian/iotop@0.6-42-ga14256a-1?arch=riscv64
