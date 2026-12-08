@@ -26,3 +26,4 @@
 - pkg:deb/debian/firebird-dev@4.0.6.3221.ds6-2?arch=ppc64el
 - pkg:deb/debian/firebird-dev@4.0.6.3221.ds6-2?arch=riscv64
 - pkg:deb/debian/firebird-dev@4.0.6.3221.ds6-2?arch=s390x
+- pkg:deb/debian/firebird-dev@4.0.7.3271.ds6-1%2Bb3?arch=amd64
