@@ -35,3 +35,4 @@
 - pkg:deb/debian/libjson-xs-perl@4.040-1~deb13u1?arch=ppc64el
 - pkg:deb/debian/libjson-xs-perl@4.040-1~deb13u1?arch=riscv64
 - pkg:deb/debian/libjson-xs-perl@4.040-1~deb13u1?arch=s390x
+- pkg:deb/debian/libjson-xs-perl@4.060-1?arch=riscv64
