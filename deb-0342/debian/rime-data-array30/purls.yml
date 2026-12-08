@@ -15,3 +15,4 @@
 - pkg:deb/debian/rime-data-array30@0.0~git20240426.557dbe3-1?arch=ppc64el
 - pkg:deb/debian/rime-data-array30@0.0~git20240426.557dbe3-1?arch=riscv64
 - pkg:deb/debian/rime-data-array30@0.0~git20240426.557dbe3-1?arch=s390x
+- pkg:deb/debian/rime-data-array30@0.0~git20240426.557dbe3-3?arch=riscv64

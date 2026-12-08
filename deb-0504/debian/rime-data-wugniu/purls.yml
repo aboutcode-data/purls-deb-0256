@@ -8,3 +8,4 @@
 - pkg:deb/debian/rime-data-wugniu@0.0~git20190120.abd1ee9-3?arch=mipsel
 - pkg:deb/debian/rime-data-wugniu@0.0~git20190120.abd1ee9-3?arch=ppc64el
 - pkg:deb/debian/rime-data-wugniu@0.0~git20190120.abd1ee9-3?arch=s390x
+- pkg:deb/debian/rime-data-wugniu@0.0~git20260618.2818f48-3?arch=riscv64
