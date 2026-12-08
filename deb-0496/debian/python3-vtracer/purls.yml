@@ -6,3 +6,4 @@
 - pkg:deb/debian/python3-vtracer@0.6.15-3%2Bb1?arch=ppc64el
 - pkg:deb/debian/python3-vtracer@0.6.15-3%2Bb1?arch=riscv64
 - pkg:deb/debian/python3-vtracer@0.6.15-3%2Bb1?arch=s390x
+- pkg:deb/debian/python3-vtracer@1.0.0-1?arch=riscv64
