@@ -18,3 +18,4 @@
 - pkg:deb/debian/libghc-clash-prelude-dev@1.8.4-1%2Bb2?arch=arm64
 - pkg:deb/debian/libghc-clash-prelude-dev@1.8.4-1%2Bb2?arch=armhf
 - pkg:deb/debian/libghc-clash-prelude-dev@1.8.4-1%2Bb2?arch=i386
+- pkg:deb/debian/libghc-clash-prelude-dev@1.8.4-1%2Bb2?arch=s390x
