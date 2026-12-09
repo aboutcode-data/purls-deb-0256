@@ -8,3 +8,5 @@
 - pkg:deb/debian/plasma-bigscreen@5.27.5-2?arch=ppc64el
 - pkg:deb/debian/plasma-bigscreen@5.27.5-2?arch=s390x
 - pkg:deb/debian/plasma-bigscreen@6.7.4-4?arch=i386
+- pkg:deb/debian/plasma-bigscreen@6.8.3-1?arch=amd64
+- pkg:deb/debian/plasma-bigscreen@6.8.3-1?arch=arm64
