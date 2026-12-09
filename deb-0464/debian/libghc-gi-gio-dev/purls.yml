@@ -21,6 +21,9 @@
 - pkg:deb/debian/libghc-gi-gio-dev@2.0.35-1?arch=riscv64
 - pkg:deb/debian/libghc-gi-gio-dev@2.0.38-1%2Bb2?arch=arm64
 - pkg:deb/debian/libghc-gi-gio-dev@2.0.38-1%2Bb3?arch=amd64
+- pkg:deb/debian/libghc-gi-gio-dev@2.0.38-1%2Bb3?arch=arm64
+- pkg:deb/debian/libghc-gi-gio-dev@2.0.38-1%2Bb4?arch=amd64
+- pkg:deb/debian/libghc-gi-gio-dev@2.0.38-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-gi-gio-dev@2.0.38-1?arch=amd64
 - pkg:deb/debian/libghc-gi-gio-dev@2.0.38-1?arch=arm64
 - pkg:deb/debian/libghc-gi-gio-dev@2.0.38-1?arch=armhf
