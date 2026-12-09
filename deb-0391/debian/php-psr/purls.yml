@@ -2,6 +2,7 @@
 - pkg:deb/debian/php-psr@1.0.1-2?arch=arm64
 - pkg:deb/debian/php-psr@1.0.1-2?arch=armhf
 - pkg:deb/debian/php-psr@1.0.1-2?arch=i386
+- pkg:deb/debian/php-psr@1.2.0-14?arch=all
 - pkg:deb/debian/php-psr@1.2.0-5?arch=amd64
 - pkg:deb/debian/php-psr@1.2.0-5?arch=arm64
 - pkg:deb/debian/php-psr@1.2.0-5?arch=armel
