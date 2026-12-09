@@ -12,3 +12,4 @@
 - pkg:deb/debian/php-apcu@5.1.22%2B4.0.11-2?arch=ppc64el
 - pkg:deb/debian/php-apcu@5.1.22%2B4.0.11-2?arch=s390x
 - pkg:deb/debian/php-apcu@5.1.24-1?arch=all
+- pkg:deb/debian/php-apcu@5.1.28-6?arch=all
