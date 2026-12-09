@@ -16,3 +16,8 @@
 - pkg:deb/debian/r-bioc-affyio@1.76.0-2?arch=ppc64el
 - pkg:deb/debian/r-bioc-affyio@1.76.0-2?arch=riscv64
 - pkg:deb/debian/r-bioc-affyio@1.76.0-2?arch=s390x
+- pkg:deb/debian/r-bioc-affyio@1.84.0-1?arch=amd64
+- pkg:deb/debian/r-bioc-affyio@1.84.0-1?arch=arm64
+- pkg:deb/debian/r-bioc-affyio@1.84.0-1?arch=loong64
+- pkg:deb/debian/r-bioc-affyio@1.84.0-1?arch=ppc64el
+- pkg:deb/debian/r-bioc-affyio@1.84.0-1?arch=riscv64
