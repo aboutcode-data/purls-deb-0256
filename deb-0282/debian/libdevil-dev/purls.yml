@@ -31,3 +31,8 @@
 - pkg:deb/debian/libdevil-dev@1.8.0.40.g6f3d5e9b%2Bdfsg-6~exp1?arch=loong64
 - pkg:deb/debian/libdevil-dev@1.8.0.40.g6f3d5e9b%2Bdfsg-6~exp1?arch=ppc64el
 - pkg:deb/debian/libdevil-dev@1.8.0.40.g6f3d5e9b%2Bdfsg-6~exp1?arch=s390x
+- pkg:deb/debian/libdevil-dev@1.8.0.40.g6f3d5e9b%2Bdfsg-6~exp2?arch=amd64
+- pkg:deb/debian/libdevil-dev@1.8.0.40.g6f3d5e9b%2Bdfsg-6~exp2?arch=arm64
+- pkg:deb/debian/libdevil-dev@1.8.0.40.g6f3d5e9b%2Bdfsg-6~exp2?arch=armhf
+- pkg:deb/debian/libdevil-dev@1.8.0.40.g6f3d5e9b%2Bdfsg-6~exp2?arch=i386
+- pkg:deb/debian/libdevil-dev@1.8.0.40.g6f3d5e9b%2Bdfsg-6~exp2?arch=ppc64el
