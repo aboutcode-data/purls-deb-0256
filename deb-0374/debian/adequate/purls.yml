@@ -15,3 +15,6 @@
 - pkg:deb/debian/adequate@0.17.6?arch=ppc64el
 - pkg:deb/debian/adequate@0.17.6?arch=riscv64
 - pkg:deb/debian/adequate@0.17.6?arch=s390x
+- pkg:deb/debian/adequate@0.18?arch=amd64
+- pkg:deb/debian/adequate@0.18?arch=i386
+- pkg:deb/debian/adequate@0.18?arch=ppc64el
