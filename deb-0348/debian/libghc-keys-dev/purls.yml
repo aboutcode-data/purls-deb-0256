@@ -22,3 +22,5 @@
 - pkg:deb/debian/libghc-keys-dev@3.12.4-1%2Bb2?arch=arm64
 - pkg:deb/debian/libghc-keys-dev@3.12.4-1%2Bb2?arch=armhf
 - pkg:deb/debian/libghc-keys-dev@3.12.4-1?arch=loong64
+- pkg:deb/debian/libghc-keys-dev@3.12.5-1?arch=arm64
+- pkg:deb/debian/libghc-keys-dev@3.12.5-1?arch=armhf
