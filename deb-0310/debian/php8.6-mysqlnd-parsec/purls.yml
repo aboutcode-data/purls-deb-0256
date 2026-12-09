@@ -4,3 +4,9 @@
 - pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-2?arch=loong64
 - pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-2?arch=ppc64el
 - pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-2?arch=s390x
+- pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-3?arch=amd64
+- pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-3?arch=arm64
+- pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-3?arch=armhf
+- pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-3?arch=i386
+- pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-3?arch=ppc64el
+- pkg:deb/debian/php8.6-mysqlnd-parsec@1.0.2-3?arch=s390x
