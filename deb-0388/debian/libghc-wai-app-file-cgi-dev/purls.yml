@@ -27,6 +27,7 @@
 - pkg:deb/debian/libghc-wai-app-file-cgi-dev@3.1.12-2?arch=arm64
 - pkg:deb/debian/libghc-wai-app-file-cgi-dev@3.1.12-2?arch=armhf
 - pkg:deb/debian/libghc-wai-app-file-cgi-dev@3.1.12-2?arch=i386
+- pkg:deb/debian/libghc-wai-app-file-cgi-dev@3.1.12-2?arch=s390x
 - pkg:deb/debian/libghc-wai-app-file-cgi-dev@3.1.9-1%2Bb1?arch=amd64
 - pkg:deb/debian/libghc-wai-app-file-cgi-dev@3.1.9-1%2Bb1?arch=armhf
 - pkg:deb/debian/libghc-wai-app-file-cgi-dev@3.1.9-1%2Bb1?arch=i386

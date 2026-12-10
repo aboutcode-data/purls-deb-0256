@@ -7,7 +7,13 @@
 - pkg:deb/debian/libghc-yaml-dev@0.11.11.2-2%2Bb2?arch=armhf
 - pkg:deb/debian/libghc-yaml-dev@0.11.11.2-2%2Bb3?arch=i386
 - pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3%2Bb4?arch=arm64
+- pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3%2Bb4?arch=armhf
 - pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3%2Bb4?arch=ppc64el
+- pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3%2Bb4?arch=s390x
+- pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3%2Bb5?arch=amd64
+- pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3%2Bb5?arch=i386
+- pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3%2Bb5?arch=ppc64el
 - pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3?arch=amd64
 - pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3?arch=arm64
 - pkg:deb/debian/libghc-yaml-dev@0.11.11.2-3?arch=armhf
