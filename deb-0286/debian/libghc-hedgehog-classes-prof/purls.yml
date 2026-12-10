@@ -17,6 +17,12 @@
 - pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-2%2Bb2?arch=i386
 - pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3%2Bb4?arch=s390x
+- pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3%2Bb5?arch=amd64
+- pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3%2Bb5?arch=arm64
+- pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3%2Bb5?arch=armhf
+- pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3%2Bb5?arch=i386
+- pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3%2Bb5?arch=ppc64el
+- pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3%2Bb5?arch=s390x
 - pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3?arch=amd64
 - pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3?arch=arm64
 - pkg:deb/debian/libghc-hedgehog-classes-prof@0.2.5.4-3?arch=armhf
