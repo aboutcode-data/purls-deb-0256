@@ -4,4 +4,5 @@
 - pkg:deb/debian/iperf-client@2.2.2%2Bdfsg2-10?arch=i386
 - pkg:deb/debian/iperf-client@2.2.2%2Bdfsg2-10?arch=loong64
 - pkg:deb/debian/iperf-client@2.2.2%2Bdfsg2-10?arch=ppc64el
+- pkg:deb/debian/iperf-client@2.2.2%2Bdfsg2-10?arch=riscv64
 - pkg:deb/debian/iperf-client@2.2.2%2Bdfsg2-10?arch=s390x
