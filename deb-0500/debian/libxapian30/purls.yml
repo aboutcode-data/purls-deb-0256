@@ -26,4 +26,5 @@
 - pkg:deb/debian/libxapian30@1.4.33-1?arch=i386
 - pkg:deb/debian/libxapian30@1.4.33-1?arch=loong64
 - pkg:deb/debian/libxapian30@1.4.33-1?arch=ppc64el
+- pkg:deb/debian/libxapian30@1.4.33-1?arch=riscv64
 - pkg:deb/debian/libxapian30@1.4.33-1?arch=s390x
