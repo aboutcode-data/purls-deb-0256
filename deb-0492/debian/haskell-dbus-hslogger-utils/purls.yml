@@ -22,6 +22,7 @@
 - pkg:deb/debian/haskell-dbus-hslogger-utils@0.1.0.1-6%2Bb2?arch=armhf
 - pkg:deb/debian/haskell-dbus-hslogger-utils@0.1.0.1-6%2Bb2?arch=s390x
 - pkg:deb/debian/haskell-dbus-hslogger-utils@0.1.0.1-6%2Bb3?arch=i386
+- pkg:deb/debian/haskell-dbus-hslogger-utils@0.1.0.1-6%2Bb3?arch=ppc64el
 - pkg:deb/debian/haskell-dbus-hslogger-utils@0.1.0.1-6?arch=amd64
 - pkg:deb/debian/haskell-dbus-hslogger-utils@0.1.0.1-6?arch=arm64
 - pkg:deb/debian/haskell-dbus-hslogger-utils@0.1.0.1-6?arch=armhf
