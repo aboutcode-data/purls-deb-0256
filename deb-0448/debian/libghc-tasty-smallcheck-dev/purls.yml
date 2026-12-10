@@ -20,4 +20,5 @@
 - pkg:deb/debian/libghc-tasty-smallcheck-dev@0.8.2-3?arch=riscv64
 - pkg:deb/debian/libghc-tasty-smallcheck-dev@0.8.2-3?arch=s390x
 - pkg:deb/debian/libghc-tasty-smallcheck-dev@0.8.2-4%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-tasty-smallcheck-dev@0.8.2-4%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-tasty-smallcheck-dev@0.8.2-4?arch=loong64
