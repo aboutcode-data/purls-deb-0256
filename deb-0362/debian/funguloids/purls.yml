@@ -9,3 +9,6 @@
 - pkg:deb/debian/funguloids@1.06-16?arch=i386
 - pkg:deb/debian/funguloids@1.06-16?arch=ppc64el
 - pkg:deb/debian/funguloids@1.06-16?arch=s390x
+- pkg:deb/debian/funguloids@1.06-18%2Bb1?arch=amd64
+- pkg:deb/debian/funguloids@1.06-18%2Bb1?arch=i386
+- pkg:deb/debian/funguloids@1.06-18%2Bb1?arch=ppc64el
