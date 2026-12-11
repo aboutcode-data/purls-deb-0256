@@ -5,3 +5,5 @@
 - pkg:deb/debian/librust-opendal-dev@0.54.0-4?arch=ppc64el
 - pkg:deb/debian/librust-opendal-dev@0.54.0-4?arch=riscv64
 - pkg:deb/debian/librust-opendal-dev@0.54.0-4?arch=s390x
+- pkg:deb/debian/librust-opendal-dev@0.59.5-1?arch=arm64
+- pkg:deb/debian/librust-opendal-dev@0.59.5-1?arch=armhf

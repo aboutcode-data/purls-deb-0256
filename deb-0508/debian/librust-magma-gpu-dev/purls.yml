@@ -6,3 +6,5 @@
 - pkg:deb/debian/librust-magma-gpu-dev@0.1.85-1?arch=ppc64el
 - pkg:deb/debian/librust-magma-gpu-dev@0.1.85-1?arch=riscv64
 - pkg:deb/debian/librust-magma-gpu-dev@0.1.85-1?arch=s390x
+- pkg:deb/debian/librust-magma-gpu-dev@0.1.91-1?arch=arm64
+- pkg:deb/debian/librust-magma-gpu-dev@0.1.91-1?arch=armhf
