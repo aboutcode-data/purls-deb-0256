@@ -6,3 +6,4 @@
 - pkg:deb/debian/libada-bar-codes-dev@005-3?arch=ppc64el
 - pkg:deb/debian/libada-bar-codes-dev@005-3?arch=riscv64
 - pkg:deb/debian/libada-bar-codes-dev@005-3?arch=s390x
+- pkg:deb/debian/libada-bar-codes-dev@006-1%2Bb2?arch=loong64
