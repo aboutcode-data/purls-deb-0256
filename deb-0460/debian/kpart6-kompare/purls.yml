@@ -6,3 +6,5 @@
 - pkg:deb/debian/kpart6-kompare@25.04.2-1?arch=ppc64el
 - pkg:deb/debian/kpart6-kompare@25.04.2-1?arch=riscv64
 - pkg:deb/debian/kpart6-kompare@25.04.2-1?arch=s390x
+- pkg:deb/debian/kpart6-kompare@26.12.0-1?arch=loong64
+- pkg:deb/debian/kpart6-kompare@26.12.0-1?arch=riscv64

@@ -19,3 +19,5 @@
 - pkg:deb/debian/libkompareinterface-dev@25.04.2-1?arch=ppc64el
 - pkg:deb/debian/libkompareinterface-dev@25.04.2-1?arch=riscv64
 - pkg:deb/debian/libkompareinterface-dev@25.04.2-1?arch=s390x
+- pkg:deb/debian/libkompareinterface-dev@26.12.0-1?arch=loong64
+- pkg:deb/debian/libkompareinterface-dev@26.12.0-1?arch=riscv64
