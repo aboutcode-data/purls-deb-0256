@@ -23,5 +23,6 @@
 - pkg:deb/debian/libghc-th-lift-instances-prof@0.1.20-4%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-th-lift-instances-prof@0.1.20-4%2Bb3?arch=i386
 - pkg:deb/debian/libghc-th-lift-instances-prof@0.1.20-4%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-th-lift-instances-prof@0.1.20-4%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-th-lift-instances-prof@0.1.20-4%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-th-lift-instances-prof@0.1.20-4?arch=loong64

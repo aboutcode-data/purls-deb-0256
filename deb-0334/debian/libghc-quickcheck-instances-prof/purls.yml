@@ -19,5 +19,6 @@
 - pkg:deb/debian/libghc-quickcheck-instances-prof@0.3.30-2?arch=ppc64el
 - pkg:deb/debian/libghc-quickcheck-instances-prof@0.3.30-2?arch=riscv64
 - pkg:deb/debian/libghc-quickcheck-instances-prof@0.3.30-2?arch=s390x
+- pkg:deb/debian/libghc-quickcheck-instances-prof@0.3.33-1%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-quickcheck-instances-prof@0.3.33-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-quickcheck-instances-prof@0.3.33-1?arch=loong64
