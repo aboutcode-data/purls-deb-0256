@@ -23,5 +23,6 @@
 - pkg:deb/debian/libghc-edit-distance-dev@0.2.2.1-15%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-edit-distance-dev@0.2.2.1-15%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-edit-distance-dev@0.2.2.1-15%2Bb3?arch=i386
+- pkg:deb/debian/libghc-edit-distance-dev@0.2.2.1-15%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-edit-distance-dev@0.2.2.1-15%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-edit-distance-dev@0.2.2.1-15?arch=loong64

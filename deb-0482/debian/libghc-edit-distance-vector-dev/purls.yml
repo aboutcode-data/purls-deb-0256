@@ -19,4 +19,5 @@
 - pkg:deb/debian/libghc-edit-distance-vector-dev@1.0.0.4-5?arch=ppc64el
 - pkg:deb/debian/libghc-edit-distance-vector-dev@1.0.0.4-5?arch=riscv64
 - pkg:deb/debian/libghc-edit-distance-vector-dev@1.0.0.4-5?arch=s390x
+- pkg:deb/debian/libghc-edit-distance-vector-dev@1.0.0.4-6%2Bb2?arch=loong64
 - pkg:deb/debian/libghc-edit-distance-vector-dev@1.0.0.4-6?arch=loong64
