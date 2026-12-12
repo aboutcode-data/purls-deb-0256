@@ -3,3 +3,4 @@
 - pkg:deb/debian/sshash@3.0.0%2Bgit20260309.028010d-1?arch=loong64
 - pkg:deb/debian/sshash@3.0.0%2Bgit20260309.028010d-1?arch=ppc64el
 - pkg:deb/debian/sshash@3.0.0%2Bgit20260309.028010d-1?arch=s390x
+- pkg:deb/debian/sshash@3.0.0%2Bgit20260309.028010d-2?arch=loong64

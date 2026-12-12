@@ -13,3 +13,4 @@
 - pkg:deb/debian/skladnik@25.08.1-1?arch=ppc64el
 - pkg:deb/debian/skladnik@25.08.1-1?arch=riscv64
 - pkg:deb/debian/skladnik@25.08.1-1?arch=s390x
+- pkg:deb/debian/skladnik@26.12.0-1?arch=riscv64
