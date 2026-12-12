@@ -11,3 +11,4 @@
 - pkg:deb/debian/milterfrom@1.0.4-2?arch=i386
 - pkg:deb/debian/milterfrom@1.0.4-2?arch=loong64
 - pkg:deb/debian/milterfrom@1.0.4-2?arch=s390x
+- pkg:deb/debian/milterfrom@1.0.4-2~bpo13%2B2?arch=ppc64el
