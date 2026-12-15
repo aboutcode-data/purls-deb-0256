@@ -19,3 +19,4 @@
 - pkg:deb/debian/xless@1.7-17?arch=ppc64el
 - pkg:deb/debian/xless@1.7-17?arch=riscv64
 - pkg:deb/debian/xless@1.7-17?arch=s390x
+- pkg:deb/debian/xless@1.7-18?arch=riscv64

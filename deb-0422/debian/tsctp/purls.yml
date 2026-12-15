@@ -13,3 +13,4 @@
 - pkg:deb/debian/tsctp@0.8.4-1?arch=ppc64el
 - pkg:deb/debian/tsctp@0.8.4-1?arch=riscv64
 - pkg:deb/debian/tsctp@0.8.4-1?arch=s390x
+- pkg:deb/debian/tsctp@0.8.8-1?arch=riscv64
