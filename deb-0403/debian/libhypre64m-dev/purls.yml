@@ -18,3 +18,4 @@
 - pkg:deb/debian/libhypre64m-dev@3.1.0-1~exp1?arch=loong64
 - pkg:deb/debian/libhypre64m-dev@3.1.0-1~exp1?arch=ppc64el
 - pkg:deb/debian/libhypre64m-dev@3.1.0-1~exp1?arch=s390x
+- pkg:deb/debian/libhypre64m-dev@3.2.0-2?arch=riscv64
