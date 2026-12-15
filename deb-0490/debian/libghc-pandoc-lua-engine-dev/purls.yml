@@ -13,3 +13,4 @@
 - pkg:deb/debian/libghc-pandoc-lua-engine-dev@0.4.3-1?arch=ppc64el
 - pkg:deb/debian/libghc-pandoc-lua-engine-dev@0.4.3-1?arch=riscv64
 - pkg:deb/debian/libghc-pandoc-lua-engine-dev@0.4.3-1?arch=s390x
+- pkg:deb/debian/libghc-pandoc-lua-engine-dev@0.5.4.3-1?arch=loong64
