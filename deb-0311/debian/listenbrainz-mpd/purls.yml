@@ -1,1 +1,2 @@
 - pkg:deb/debian/listenbrainz-mpd@2.6.0%2Bds-2%2Bb1?arch=riscv64
+- pkg:deb/debian/listenbrainz-mpd@2.6.1%2Bds-1?arch=riscv64
