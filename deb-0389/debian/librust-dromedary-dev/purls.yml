@@ -13,3 +13,4 @@
 - pkg:deb/debian/librust-dromedary-dev@0.1.11-2?arch=loong64
 - pkg:deb/debian/librust-dromedary-dev@0.1.11-2?arch=ppc64el
 - pkg:deb/debian/librust-dromedary-dev@0.1.11-2?arch=s390x
+- pkg:deb/debian/librust-dromedary-dev@0.1.11-4?arch=riscv64
