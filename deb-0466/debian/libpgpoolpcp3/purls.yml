@@ -1,1 +1,2 @@
 - pkg:deb/debian/libpgpoolpcp3@4.7.3-2?arch=riscv64
+- pkg:deb/debian/libpgpoolpcp3@4.7.4-1?arch=riscv64
