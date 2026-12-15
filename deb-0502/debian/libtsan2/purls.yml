@@ -46,3 +46,7 @@
 - pkg:deb/debian/libtsan2@17-20261203-1?arch=loong64
 - pkg:deb/debian/libtsan2@17-20261203-1?arch=s390x
 - pkg:deb/debian/libtsan2@17-20261206-1?arch=ppc64el
+- pkg:deb/debian/libtsan2@17-20261212-1?arch=arm64
+- pkg:deb/debian/libtsan2@17-20261212-1?arch=loong64
+- pkg:deb/debian/libtsan2@17-20261212-1?arch=ppc64el
+- pkg:deb/debian/libtsan2@17-20261212-1?arch=s390x
