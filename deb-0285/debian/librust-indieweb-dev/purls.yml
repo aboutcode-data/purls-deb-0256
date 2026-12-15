@@ -1,3 +1,4 @@
+- pkg:deb/debian/librust-indieweb-dev@0.10.0%2Bds-2?arch=all
 - pkg:deb/debian/librust-indieweb-dev@0.4.5-11?arch=all
 - pkg:deb/debian/librust-indieweb-dev@0.4.5-7?arch=amd64
 - pkg:deb/debian/librust-indieweb-dev@0.4.5-7?arch=arm64
