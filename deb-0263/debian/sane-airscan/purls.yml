@@ -26,3 +26,4 @@
 - pkg:deb/debian/sane-airscan@0.99.36-2%2Bb1?arch=ppc64el
 - pkg:deb/debian/sane-airscan@0.99.36-2%2Bb1?arch=riscv64
 - pkg:deb/debian/sane-airscan@0.99.36-2%2Bb1?arch=s390x
+- pkg:deb/debian/sane-airscan@0.99.38-1?arch=riscv64

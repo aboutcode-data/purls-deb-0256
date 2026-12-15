@@ -26,3 +26,16 @@
 - pkg:deb/debian/syncthing-discosrv@1.29.5~ds1-3?arch=ppc64el
 - pkg:deb/debian/syncthing-discosrv@1.29.5~ds1-3?arch=riscv64
 - pkg:deb/debian/syncthing-discosrv@1.29.5~ds1-3?arch=s390x
+- pkg:deb/debian/syncthing-discosrv@2.1.7~ds1-1?arch=amd64
+- pkg:deb/debian/syncthing-discosrv@2.1.7~ds1-1?arch=arm64
+- pkg:deb/debian/syncthing-discosrv@2.1.7~ds1-1?arch=armhf
+- pkg:deb/debian/syncthing-discosrv@2.1.7~ds1-1?arch=loong64
+- pkg:deb/debian/syncthing-discosrv@2.1.7~ds1-1?arch=ppc64el
+- pkg:deb/debian/syncthing-discosrv@2.1.7~ds1-1?arch=s390x
+- pkg:deb/debian/syncthing-discosrv@2.2.0~ds1-1?arch=amd64
+- pkg:deb/debian/syncthing-discosrv@2.2.0~ds1-1?arch=arm64
+- pkg:deb/debian/syncthing-discosrv@2.2.0~ds1-1?arch=armhf
+- pkg:deb/debian/syncthing-discosrv@2.2.0~ds1-1?arch=i386
+- pkg:deb/debian/syncthing-discosrv@2.2.0~ds1-1?arch=loong64
+- pkg:deb/debian/syncthing-discosrv@2.2.0~ds1-1?arch=ppc64el
+- pkg:deb/debian/syncthing-discosrv@2.2.0~ds1-1?arch=s390x
