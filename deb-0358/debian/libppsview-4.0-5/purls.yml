@@ -19,3 +19,7 @@
 - pkg:deb/debian/libppsview-4.0-5@49.8-2?arch=ppc64el
 - pkg:deb/debian/libppsview-4.0-5@49.8-2?arch=riscv64
 - pkg:deb/debian/libppsview-4.0-5@49.8-2?arch=s390x
+- pkg:deb/debian/libppsview-4.0-5@51.1-1?arch=amd64
+- pkg:deb/debian/libppsview-4.0-5@51.1-1?arch=i386
+- pkg:deb/debian/libppsview-4.0-5@51.1-1?arch=loong64
+- pkg:deb/debian/libppsview-4.0-5@51.1-1?arch=s390x
