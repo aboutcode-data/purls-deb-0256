@@ -27,3 +27,6 @@
 - pkg:deb/debian/asn1c@0.9.29%2Bdfsg-3?arch=loong64
 - pkg:deb/debian/asn1c@0.9.29%2Bdfsg-3?arch=ppc64el
 - pkg:deb/debian/asn1c@0.9.29%2Bdfsg-3?arch=s390x
+- pkg:deb/debian/asn1c@0.9.29%2Bdfsg-5?arch=i386
+- pkg:deb/debian/asn1c@0.9.29%2Bdfsg-5?arch=loong64
+- pkg:deb/debian/asn1c@0.9.29%2Bdfsg-5?arch=s390x
