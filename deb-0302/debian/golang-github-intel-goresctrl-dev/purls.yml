@@ -1,1 +1,2 @@
+- pkg:deb/debian/golang-github-intel-goresctrl-dev@0.12.0-1?arch=all
 - pkg:deb/debian/golang-github-intel-goresctrl-dev@0.3.0-2?arch=all

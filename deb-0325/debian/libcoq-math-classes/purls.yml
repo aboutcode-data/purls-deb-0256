@@ -20,3 +20,7 @@
 - pkg:deb/debian/libcoq-math-classes@9.0.0-2?arch=ppc64el
 - pkg:deb/debian/libcoq-math-classes@9.0.0-2?arch=riscv64
 - pkg:deb/debian/libcoq-math-classes@9.0.0-2?arch=s390x
+- pkg:deb/debian/libcoq-math-classes@9.2.0-2?arch=amd64
+- pkg:deb/debian/libcoq-math-classes@9.2.0-2?arch=arm64
+- pkg:deb/debian/libcoq-math-classes@9.2.0-2?arch=ppc64el
+- pkg:deb/debian/libcoq-math-classes@9.2.0-2?arch=s390x
