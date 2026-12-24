@@ -1,1 +1,2 @@
 - pkg:deb/debian/mathcomp-doc@2.5.0-2?arch=all
+- pkg:deb/debian/mathcomp-doc@2.6.0-4?arch=all
