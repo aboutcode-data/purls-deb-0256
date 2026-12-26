@@ -26,3 +26,4 @@
 - pkg:deb/debian/prometheus-snmp-exporter@0.29.0-1?arch=ppc64el
 - pkg:deb/debian/prometheus-snmp-exporter@0.29.0-1?arch=riscv64
 - pkg:deb/debian/prometheus-snmp-exporter@0.29.0-1?arch=s390x
+- pkg:deb/debian/prometheus-snmp-exporter@0.31.0-2?arch=riscv64
