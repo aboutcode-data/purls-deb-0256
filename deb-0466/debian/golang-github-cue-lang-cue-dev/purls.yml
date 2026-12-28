@@ -1,2 +1,3 @@
 - pkg:deb/debian/golang-github-cue-lang-cue-dev@0.12.0.-1?arch=all
 - pkg:deb/debian/golang-github-cue-lang-cue-dev@0.14.2-1?arch=all
+- pkg:deb/debian/golang-github-cue-lang-cue-dev@0.18.1-1~exp0?arch=all
