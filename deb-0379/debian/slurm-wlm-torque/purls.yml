@@ -3,3 +3,4 @@
 - pkg:deb/debian/slurm-wlm-torque@24.11.5-4?arch=all
 - pkg:deb/debian/slurm-wlm-torque@25.05.4-2?arch=all
 - pkg:deb/debian/slurm-wlm-torque@26.05.5-1?arch=all
+- pkg:deb/debian/slurm-wlm-torque@26.11.2-1?arch=all
