@@ -26,3 +26,4 @@
 - pkg:deb/debian/gftp-text@2.9.1~beta-5?arch=ppc64el
 - pkg:deb/debian/gftp-text@2.9.1~beta-5?arch=riscv64
 - pkg:deb/debian/gftp-text@2.9.1~beta-5?arch=s390x
+- pkg:deb/debian/gftp-text@2.9.1~beta-6%2Bb1?arch=ppc64el

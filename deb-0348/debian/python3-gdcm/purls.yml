@@ -34,4 +34,6 @@
 - pkg:deb/debian/python3-gdcm@3.0.8-2?arch=arm64
 - pkg:deb/debian/python3-gdcm@3.0.8-2?arch=armhf
 - pkg:deb/debian/python3-gdcm@3.0.8-2?arch=i386
+- pkg:deb/debian/python3-gdcm@3.2.10-5%2Bb1?arch=armhf
+- pkg:deb/debian/python3-gdcm@3.2.10-5%2Bb1?arch=ppc64el
 - pkg:deb/debian/python3-gdcm@3.2.10-5?arch=riscv64
