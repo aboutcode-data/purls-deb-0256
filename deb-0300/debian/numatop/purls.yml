@@ -9,3 +9,6 @@
 - pkg:deb/debian/numatop@2.5.1-2?arch=amd64
 - pkg:deb/debian/numatop@2.5.1-2?arch=i386
 - pkg:deb/debian/numatop@2.5.1-2?arch=ppc64el
+- pkg:deb/debian/numatop@2.5.1-7?arch=amd64
+- pkg:deb/debian/numatop@2.5.1-7?arch=i386
+- pkg:deb/debian/numatop@2.5.1-7?arch=ppc64el
