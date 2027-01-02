@@ -6,3 +6,4 @@
 - pkg:deb/debian/libpdl-io-gd-perl@2.103-2?arch=ppc64el
 - pkg:deb/debian/libpdl-io-gd-perl@2.103-2?arch=riscv64
 - pkg:deb/debian/libpdl-io-gd-perl@2.103-2?arch=s390x
+- pkg:deb/debian/libpdl-io-gd-perl@2.104-1?arch=riscv64

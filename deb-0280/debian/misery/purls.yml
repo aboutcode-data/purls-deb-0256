@@ -19,3 +19,4 @@
 - pkg:deb/debian/misery@0.2-1.2%2Bb3?arch=ppc64el
 - pkg:deb/debian/misery@0.2-1.2%2Bb3?arch=riscv64
 - pkg:deb/debian/misery@0.2-1.2%2Bb3?arch=s390x
+- pkg:deb/debian/misery@0.2-2?arch=riscv64

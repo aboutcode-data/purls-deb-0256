@@ -2,3 +2,4 @@
 - pkg:deb/debian/libemail-sender-perl@2.600-1?arch=all
 - pkg:deb/debian/libemail-sender-perl@2.601-1?arch=all
 - pkg:deb/debian/libemail-sender-perl@2.603-1?arch=all
+- pkg:deb/debian/libemail-sender-perl@2.604-1?arch=all
