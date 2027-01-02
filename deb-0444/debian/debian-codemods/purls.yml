@@ -13,3 +13,8 @@
 - pkg:deb/debian/debian-codemods@0.189?arch=loong64
 - pkg:deb/debian/debian-codemods@0.189?arch=ppc64el
 - pkg:deb/debian/debian-codemods@0.189?arch=s390x
+- pkg:deb/debian/debian-codemods@0.191?arch=arm64
+- pkg:deb/debian/debian-codemods@0.191?arch=armhf
+- pkg:deb/debian/debian-codemods@0.191?arch=loong64
+- pkg:deb/debian/debian-codemods@0.191?arch=ppc64el
+- pkg:deb/debian/debian-codemods@0.191?arch=s390x
